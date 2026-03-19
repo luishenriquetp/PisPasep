@@ -1,0 +1,189 @@
+{
+    "quotes": [
+        {
+            "text": "A vida não examinada não vale a pena ser vivida.",
+            "author": "Sócrates",
+            "category": "filosofia-classica"
+        },
+        {
+            "text": "Você tem poder sobre sua mente - não sobre eventos externos. Perceba isso, e você encontrará a força.",
+            "author": "Marco Aurélio",
+            "category": "estoicismo"
+        },
+        {
+            "text": "A jornada de mil milhas começa com um único passo.",
+            "author": "Laozi",
+            "category": "filosofia-oriental"
+        },
+        {
+            "text": "A pressa é inimiga da perfeição.",
+            "author": "Provérbio Popular",
+            "category": "proverbios"
+        },
+        {
+            "text": "Penso, logo existo.",
+            "author": "René Descartes",
+            "category": "iluminismo"
+        },
+        {
+            "text": "O homem está condenado a ser livre.",
+            "author": "Jean-Paul Sartre",
+            "category": "existencialismo"
+        },
+        {
+            "text": "A felicidade pode ser encontrada mesmo nas horas mais sombrias, se a pessoa se lembrar de acender a luz.",
+            "author": "Alvo Dumbledore",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "Sofremos mais na imaginação do que na realidade.",
+            "author": "Sêneca",
+            "category": "estoicismo"
+        },
+        {
+            "text": "Se você quer viver uma vida feliz, amarre-a a uma meta, não a pessoas ou coisas.",
+            "author": "Albert Einstein",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "O segredo da felicidade não é fazer sempre o que se quer, mas querer sempre o que se faz.",
+            "author": "Leon Tolstói",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "A única coisa que sei é que nada sei.",
+            "author": "Sócrates",
+            "category": "filosofia-classica"
+        },
+        {
+            "text": "Aquele que luta com monstros deve acautelar-se para não se tornar também um monstro.",
+            "author": "Friedrich Nietzsche",
+            "category": "existencialismo"
+        },
+        {
+            "text": "O que não me mata, me fortalece.",
+            "author": "Friedrich Nietzsche",
+            "category": "existencialismo"
+        },
+        {
+            "text": "A natureza de Buda é a natureza de quem não tem natureza.",
+            "author": "Bodhidharma",
+            "category": "filosofia-oriental"
+        },
+        {
+            "text": "A paciência é uma virtude.",
+            "author": "Provérbio Popular",
+            "category": "proverbios"
+        },
+        {
+            "text": "A primeira e melhor vitória é conquistar a si mesmo.",
+            "author": "Platão",
+            "category": "filosofia-classica"
+        },
+        {
+            "text": "Não podemos controlar o vento, mas podemos ajustar as velas.",
+            "author": "Sêneca",
+            "category": "estoicismo"
+        },
+        {
+            "text": "A mente é tudo. O que você pensa, você se torna.",
+            "author": "Buda",
+            "category": "filosofia-oriental"
+        },
+        {
+            "text": "O homem nasce livre, e por toda a parte encontra-se a ferros.",
+            "author": "Jean-Jacques Rousseau",
+            "category": "iluminismo"
+        },
+        {
+            "text": "No meio da dificuldade encontra-se a oportunidade.",
+            "author": "Albert Einstein",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "A dúvida é o princípio da sabedoria.",
+            "author": "Aristóteles",
+            "category": "filosofia-classica"
+        },
+        {
+            "text": "Quem tem um 'porquê' para viver, pode suportar quase qualquer 'como'.",
+            "author": "Friedrich Nietzsche",
+            "category": "existencialismo"
+        },
+        {
+            "text": "A verdadeira generosidade para com o futuro consiste em dar tudo ao presente.",
+            "author": "Albert Camus",
+            "category": "existencialismo"
+        },
+        {
+            "text": "A simplicidade é o último grau de sofisticação.",
+            "author": "Leonardo da Vinci",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "Aja como se o que você faz fizesse a diferença. Porque faz.",
+            "author": "William James",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "O sucesso é a soma de pequenos esforços repetidos dia após dia.",
+            "author": "Robert Collier",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "Se a oportunidade não bate, construa uma porta.",
+            "author": "Milton Berle",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "O único lugar onde o sucesso vem antes do trabalho é no dicionário.",
+            "author": "Vidal Sassoon",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "Não julgue cada dia pela colheita que você obtém, mas pelas sementes que você planta.",
+            "author": "Robert Louis Stevenson",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "A educação é a arma mais poderosa que você pode usar para mudar o mundo.",
+            "author": "Nelson Mandela",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "A maior glória em viver não reside em nunca cair, mas em nos levantarmos cada vez que caímos.",
+            "author": "Nelson Mandela",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "Acredite que você pode, e você já está no meio do caminho.",
+            "author": "Theodore Roosevelt",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "O futuro pertence àqueles que acreditam na beleza de seus sonhos.",
+            "author": "Eleanor Roosevelt",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "A felicidade não é algo pronto. Ela vem de suas próprias ações.",
+            "author": "Dalai Lama",
+            "category": "filosofia-oriental"
+        },
+        {
+            "text": "Seja a mudança que você deseja ver no mundo.",
+            "author": "Mahatma Gandhi",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "Olho por olho, e o mundo acabará cego.",
+            "author": "Mahatma Gandhi",
+            "category": "filosofia-geral"
+        },
+        {
+            "text": "A imaginação é mais importante que o conhecimento.",
+            "author": "Albert Einstein",
+            "category": "filosofia-geral"
+        }
+    ]
+}
