@@ -1,0 +1,7 @@
+{
+  "name": "Citatio",
+  "displayName": "Citatio",
+  "android": {
+    "package": "com.anonymous.citatio"
+  }
+}

@@ -1,0 +1,27 @@
+# Node
+node_modules/
+
+# Expo
+.expo/
+
+# React Native
+android/app/build/
+ios/build/
+
+# CocoaPods
+ios/Pods/
+
+# Ruby Bundler
+vendor/bundle/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# IDEs e SO
+.DS_Store
+.vscode/
+.idea/
+
+# Outros
+*.log

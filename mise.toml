@@ -1,0 +1,24 @@
+[tools]
+node = "20.19.4"
+ruby = "3.1.6"
+java = "17"
+
+[env]
+JAVA_HOME = "{{ xdg_data_home }}/mise/installs/java/17.0.2"
+ANDROID_HOME = "{{ env.HOME }}/Library/Android/sdk"
+_.path = [
+  "{{ env.HOME }}/Library/Android/sdk/emulator",
+  "{{ env.HOME }}/Library/Android/sdk/tools",
+  "{{ env.HOME }}/Library/Android/sdk/platform-tools"
+]
+
+[tasks]
+bundle_install = "bundle install"
+start_android = "npx react-native run-android"
+start_ios = "npx react-native run-ios"
+test = "npm test"
+all = """
+bundle install
+npx react-native run-android
+npm test
+"""
