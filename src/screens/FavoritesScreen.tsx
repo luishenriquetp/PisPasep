@@ -1,7 +1,9 @@
 import React, { useState, useCallback } from 'react';
 import { View, Text, StyleSheet, FlatList, TouchableOpacity } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
+import { LinearGradient } from 'expo-linear-gradient';
 import { getFavorites, toggleFavorite } from '../services/favoriteService';
 import { Quote } from '../types';
 
@@ -26,18 +28,23 @@ export default function FavoritesScreen() {
     };
 
     const renderItem = ({ item }: { item: Quote }) => (
-        <View style={styles.card}>
+        <LinearGradient
+            colors={['#4fc3f7', '#9575cd']}
+            style={styles.card}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+        >
             <Text style={styles.quoteText}>"{item.text}"</Text>
             <Text style={styles.author}>- {item.author?.name}</Text>
             <TouchableOpacity style={styles.removeButton} onPress={() => removeFavorite(item)}>
-                <Ionicons name="trash-outline" size={20} color="#e74c3c" />
-                <Text style={styles.removeText}>Remover</Text>
+                <Ionicons name="trash-outline" size={20} color="#fff" />
+                <Text style={styles.removeText}>Remover dos Favoritos</Text>
             </TouchableOpacity>
-        </View>
+        </LinearGradient>
     );
 
     return (
-        <View style={styles.container}>
+        <SafeAreaView style={styles.container}>
             <FlatList
                 data={favorites}
                 keyExtractor={(item) => item.id.toString()}
@@ -50,36 +57,36 @@ export default function FavoritesScreen() {
                     </View>
                 }
             />
-        </View>
+        </SafeAreaView>
     );
 }
 
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: '#f5f5f5',
+        backgroundColor: '#fff',
     },
     listContent: {
         padding: 16,
+        flexGrow: 1,
     },
     card: {
-        backgroundColor: 'white',
         padding: 20,
         marginBottom: 12,
-        borderRadius: 8,
-        elevation: 2,
+        borderRadius: 12,
+        elevation: 4,
     },
     quoteText: {
         fontSize: 16,
         fontStyle: 'italic',
-        color: '#333',
+        color: '#fff',
         marginBottom: 8,
     },
     author: {
         fontSize: 14,
         fontWeight: 'bold',
         textAlign: 'right',
-        color: '#666',
+        color: '#eee',
         marginBottom: 10,
     },
     removeButton: {
@@ -89,13 +96,14 @@ const styles = StyleSheet.create({
         marginTop: 5,
     },
     removeText: {
-        color: '#e74c3c',
+        color: '#fff',
         marginLeft: 5,
         fontSize: 12,
     },
     emptyContainer: {
+        flex: 1,
         alignItems: 'center',
-        marginTop: 50,
+        justifyContent: 'center',
     },
     emptyText: {
         marginTop: 10,

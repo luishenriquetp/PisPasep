@@ -1,7 +1,21 @@
 {
-  "name": "Citatio",
-  "displayName": "Citatio",
-  "android": {
-    "package": "com.anonymous.citatio"
+  "expo": {
+    "name": "Citatio",
+    "slug": "citatio",
+    "version": "1.0.0",
+    "icon": "./assets/citatio-icon-7.png",
+    "splash": {
+      "image": "./assets/citatio-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#fefff9"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/citatio-icon-7.png",
+        "backgroundColor": "#fefff9",
+        "monochromeImage": "./assets/citatio-icon-7.png"
+      },
+      "package": "com.luishenriquetp.citatio"
+    }
   }
 }

@@ -31,10 +31,11 @@ app.use((err: any, req: any, res: any, next: any) => {
     res.status(500).json({ error: 'Internal Server Error' });
 });
 
-app.listen(PORT, () => {
-    console.log(`✅ Server running on http://localhost:${PORT}`);
-    console.log(`📍 Health check: http://localhost:${PORT}/health`);
-    console.log(`📋 Quotes (list): http://localhost:${PORT}/api/quotes/list`);
-    console.log(`🎲 Quotes (random): http://localhost:${PORT}/api/quotes/random`);
-    console.log(`🔄 Sync Zenquotes: POST http://localhost:${PORT}/api/sync/zenquotes`);
+app.listen(Number(PORT), '0.0.0.0', () => {
+    const host = 'localhost'; // Para exibição nos logs
+    console.log(`✅ Server running on http://${host}:${PORT}`);
+    console.log(`📍 Health check: http://${host}:${PORT}/health`);
+    console.log(`📋 Quotes (list): http://${host}:${PORT}/api/quotes/list`);
+    console.log(`🎲 Quotes (random): http://${host}:${PORT}/api/quotes/random`);
+    console.log(`🔄 Sync Zenquotes: POST http://${host}:${PORT}/api/sync/zenquotes`);
 });

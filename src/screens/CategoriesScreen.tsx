@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { View, Text, StyleSheet, FlatList, TouchableOpacity, ActivityIndicator } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { LinearGradient } from 'expo-linear-gradient';
 import { api } from '../services/api';
 
 interface Category {
@@ -30,57 +32,66 @@ export default function CategoriesScreen({ navigation }: any) {
 
     const renderItem = ({ item }: { item: Category }) => (
         <TouchableOpacity
-            style={styles.card}
             onPress={() => navigation.navigate('CategoryQuotes', { slug: item.slug, name: item.name })}
         >
-            <Text style={styles.cardTitle}>{item.name}</Text>
-            {/* Futuramente podemos adicionar ícones aqui */}
+            <LinearGradient
+                colors={['#4fc3f7', '#9575cd']}
+                style={styles.card}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 1 }}
+            >
+                <Text style={styles.cardTitle}>{item.name}</Text>
+            </LinearGradient>
         </TouchableOpacity>
     );
 
     if (loading) {
         return (
-            <View style={styles.center}>
-                <ActivityIndicator size="large" color="#f4511e" />
-            </View>
+            <SafeAreaView style={styles.center}>
+                <ActivityIndicator size="large" color="#4fc3f7" />
+            </SafeAreaView>
         );
     }
 
     return (
-        <View style={styles.container}>
+        <SafeAreaView style={styles.container}>
             <FlatList
                 data={categories}
                 keyExtractor={(item) => item.id.toString()}
                 renderItem={renderItem}
                 contentContainerStyle={styles.listContent}
             />
-        </View>
+        </SafeAreaView>
     );
 }
 
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: '#f5f5f5',
+        backgroundColor: '#fff',
     },
     center: {
         flex: 1,
         justifyContent: 'center',
         alignItems: 'center',
+        backgroundColor: '#fff',
     },
     listContent: {
         padding: 16,
     },
     card: {
-        backgroundColor: 'white',
         padding: 20,
         marginBottom: 12,
-        borderRadius: 8,
-        elevation: 2,
+        borderRadius: 12,
+        elevation: 4,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.2,
+        shadowRadius: 4,
     },
     cardTitle: {
         fontSize: 18,
         fontWeight: 'bold',
-        color: '#333',
+        color: '#fff',
     },
 });

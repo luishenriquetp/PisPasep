@@ -11,7 +11,9 @@ export function loadQuotesFromFile(): LocalQuote[] {
     try {
         console.log('📦 Loading local quotes from JSON file...');
         // Caminho relativo para o arquivo JSON
-        const filePath = path.join(__dirname, '../data/quotes-pt-large.json');
+        // Usando process.cwd() para garantir que o caminho seja relativo à raiz do projeto (pasta backend)
+        const filePath = path.join(process.cwd(), 'src', 'data', 'quotes-pt-large.json');
+        console.log(`Resolved local quotes file path: ${filePath}`); // Adicionado para depuração
         const fileContent = fs.readFileSync(filePath, 'utf-8');
         const data = JSON.parse(fileContent);
 
